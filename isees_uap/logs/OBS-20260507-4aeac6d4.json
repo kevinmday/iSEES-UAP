@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-05-07T13:15:02.218790+00:00",
+  "observation": {
+    "observation_id": "OBS-20260507-4aeac6d4",
+    "report_type": "ROR",
+    "submission": {
+      "submission_time_utc": "2026-05-07T13:15:02.218790+00:00",
+      "submission_channel": "test_harness",
+      "client_version": "unknown",
+      "session_id": ""
+    },
+    "observation_time": {
+      "time_raw": "2026-05-07T13:27:02.205218+00:00",
+      "timezone_raw": "UTC",
+      "time_accuracy": "",
+      "duration_raw": ""
+    },
+    "raw_geo": {
+      "location_text": "Outside Medford",
+      "lat": 42.329,
+      "lon": -122.8701,
+      "altitude_raw": null,
+      "geo_source": "manual",
+      "location_accuracy": "approximate"
+    },
+    "observer": {
+      "observer_type": "civilian",
+      "observer_count": 1,
+      "language_raw": "en",
+      "experience_level": "",
+      "contact_permitted": false
+    },
+    "environment": {
+      "weather_raw": "clear",
+      "visibility_raw": "good",
+      "terrain_raw": "hills",
+      "light_conditions_raw": "night"
+    },
+    "object_description": {
+      "shape_raw": "sphere",
+      "movement_raw": "instant acceleration",
+      "lights_raw": "glowing",
+      "sound_raw": "silent",
+      "object_count_raw": null,
+      "additional_characteristics_raw": ""
+    },
+    "content": {
+      "narrative_raw": "A glowing sphere appeared over the hills outside Medford. It hovered briefly before accelerating instantly upward.",
+      "media_raw": []
+    },
+    "client_metadata": {
+      "device_type": "",
+      "platform": "",
+      "app_language": "",
+      "network_type": ""
+    },
+    "integrity": {
+      "hash": "",
+      "signature": ""
+    }
+  }
+}

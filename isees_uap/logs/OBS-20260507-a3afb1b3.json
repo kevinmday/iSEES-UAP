@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-05-07T13:15:02.220241+00:00",
+  "observation": {
+    "observation_id": "OBS-20260507-a3afb1b3",
+    "report_type": "ROR",
+    "submission": {
+      "submission_time_utc": "2026-05-07T13:15:02.220241+00:00",
+      "submission_channel": "test_harness",
+      "client_version": "unknown",
+      "session_id": ""
+    },
+    "observation_time": {
+      "time_raw": "2026-05-07T21:15:02.205218+00:00",
+      "timezone_raw": "UTC",
+      "time_accuracy": "",
+      "duration_raw": ""
+    },
+    "raw_geo": {
+      "location_text": "Portland Oregon",
+      "lat": 45.5152,
+      "lon": -122.6784,
+      "altitude_raw": null,
+      "geo_source": "manual",
+      "location_accuracy": "high"
+    },
+    "observer": {
+      "observer_type": "pilot",
+      "observer_count": 1,
+      "language_raw": "en",
+      "experience_level": "",
+      "contact_permitted": false
+    },
+    "environment": {
+      "weather_raw": "cloudy",
+      "visibility_raw": "moderate",
+      "terrain_raw": "urban",
+      "light_conditions_raw": "dusk"
+    },
+    "object_description": {
+      "shape_raw": "triangle",
+      "movement_raw": "zig zag",
+      "lights_raw": "red lights",
+      "sound_raw": "low hum",
+      "object_count_raw": null,
+      "additional_characteristics_raw": ""
+    },
+    "content": {
+      "narrative_raw": "A triangular craft with red lights moved in a zig zag pattern above Portland during dusk.",
+      "media_raw": []
+    },
+    "client_metadata": {
+      "device_type": "",
+      "platform": "",
+      "app_language": "",
+      "network_type": ""
+    },
+    "integrity": {
+      "hash": "",
+      "signature": ""
+    }
+  }
+}

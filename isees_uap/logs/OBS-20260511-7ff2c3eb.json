@@ -1,0 +1,660 @@
+{
+  "schema_version": "4.0",
+  "generated_utc": "2026-05-11T13:14:33.320184+00:00",
+  "observation": {
+    "observation_id": "OBS-20260511-7ff2c3eb",
+    "report_type": "ROR",
+    "submission": {
+      "submission_time_utc": "2026-05-11T13:14:33.320184+00:00",
+      "submission_channel": "web_form"
+    },
+    "observation_time": {
+      "time_raw": "21:45",
+      "duration_raw": "45"
+    },
+    "raw_geo": {
+      "location_text": "Honolulu, hi"
+    },
+    "environment": {
+      "weather_raw": "clear sky"
+    },
+    "content": {
+      "narrative_raw": "large triangle with white lights. football field size. zoomed over the horizon in a moment! no sound!"
+    },
+    "provenance": {
+      "environment": "development",
+      "trust_domain": "public_ror",
+      "observer_mode": "civilian_submission",
+      "synthetic": false,
+      "fixture": false,
+      "replay": false
+    }
+  },
+  "kod": {
+    "execution_mode": "deep_analysis",
+    "execution_success": true,
+    "engines_executed": [
+      "aviation_engine"
+    ],
+    "engines_failed": [],
+    "execution_summary": "KOD manager completed successfully using 1 engine(s).",
+    "pipeline_result": {
+      "observation": {
+        "observation_id": "OBS-F96B18F0",
+        "time": "2026-05-11T13:14:33.320184+00:00",
+        "lat": 0.0,
+        "lon": 0.0,
+        "city": null,
+        "state": null,
+        "shape": null,
+        "movement": null,
+        "confidence": 0.5,
+        "candidate_count": 3,
+        "residual_score": 0.18,
+        "kod_complete": true,
+        "trust_domain": "public_ror",
+        "observer_mode": "civilian_submission",
+        "synthetic": false,
+        "replay": false
+      },
+      "candidate_count": 3,
+      "candidates": [
+        {
+          "candidate_id": "CAND-488EB91C",
+          "candidate_type": "helicopter",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 1.58,
+          "bearing_deg": 50.71,
+          "altitude_ft": 2400,
+          "heading_deg": 310,
+          "speed_kts": 118,
+          "confidence_score": 0.735,
+          "overall_alignment": 0.735,
+          "anomaly_conflict": 0.12,
+          "contradiction_pressure": 0.18,
+          "explanatory_completeness": 0.82,
+          "residual_pressure": 0.18,
+          "likely_match": true,
+          "elimination_confidence": 0.735,
+          "anomaly_conflict_score": 0.12,
+          "contradiction_summary": [
+            "silent_behavior_unresolved"
+          ],
+          "unresolved_features": [
+            "instant_vertical_acceleration"
+          ],
+          "topology_domain": "aviation",
+          "explained_features": [
+            "altitude consistency",
+            "flight behavior",
+            "speed profile",
+            "structured maneuvering",
+            "trajectory continuity"
+          ]
+        },
+        {
+          "candidate_id": "CAND-AF5AFFB6",
+          "candidate_type": "aircraft",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 6.14,
+          "bearing_deg": 324.58,
+          "altitude_ft": 31000,
+          "heading_deg": 184,
+          "speed_kts": 441,
+          "confidence_score": 0.682,
+          "overall_alignment": 0.682,
+          "anomaly_conflict": 0.12,
+          "contradiction_pressure": 0.18,
+          "explanatory_completeness": 0.82,
+          "residual_pressure": 0.18,
+          "likely_match": true,
+          "elimination_confidence": 0.682,
+          "anomaly_conflict_score": 0.12,
+          "contradiction_summary": [
+            "silent_behavior_unresolved"
+          ],
+          "unresolved_features": [
+            "instant_vertical_acceleration"
+          ],
+          "topology_domain": "aviation",
+          "explained_features": [
+            "altitude consistency",
+            "flight behavior",
+            "speed profile",
+            "structured maneuvering",
+            "trajectory continuity"
+          ]
+        },
+        {
+          "candidate_id": "CAND-3FF95771",
+          "candidate_type": "aircraft",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 3.08,
+          "bearing_deg": 130.6,
+          "altitude_ft": 12000,
+          "heading_deg": 47,
+          "speed_kts": 232,
+          "confidence_score": 0.682,
+          "overall_alignment": 0.682,
+          "anomaly_conflict": 0.12,
+          "contradiction_pressure": 0.18,
+          "explanatory_completeness": 0.82,
+          "residual_pressure": 0.18,
+          "likely_match": true,
+          "elimination_confidence": 0.682,
+          "anomaly_conflict_score": 0.12,
+          "contradiction_summary": [
+            "silent_behavior_unresolved"
+          ],
+          "unresolved_features": [
+            "instant_vertical_acceleration"
+          ],
+          "topology_domain": "aviation",
+          "explained_features": [
+            "altitude consistency",
+            "flight behavior",
+            "speed profile",
+            "structured maneuvering",
+            "trajectory continuity"
+          ]
+        }
+      ],
+      "fusion": {
+        "dominant_candidate": {
+          "candidate_id": "CAND-488EB91C",
+          "candidate_type": "helicopter",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 1.58,
+          "bearing_deg": 50.71,
+          "altitude_ft": 2400,
+          "heading_deg": 310,
+          "speed_kts": 118,
+          "confidence_score": 0.735,
+          "overall_alignment": 0.735,
+          "anomaly_conflict": 0.12,
+          "contradiction_pressure": 0.18,
+          "explanatory_completeness": 0.82,
+          "residual_pressure": 0.18,
+          "likely_match": true,
+          "elimination_confidence": 0.735,
+          "anomaly_conflict_score": 0.12,
+          "contradiction_summary": [
+            "silent_behavior_unresolved"
+          ],
+          "unresolved_features": [
+            "instant_vertical_acceleration"
+          ],
+          "topology_domain": "aviation",
+          "explained_features": [
+            "altitude consistency",
+            "flight behavior",
+            "speed profile",
+            "structured maneuvering",
+            "trajectory continuity"
+          ]
+        },
+        "ranked_candidates": [
+          {
+            "candidate_id": "CAND-488EB91C",
+            "candidate_type": "helicopter",
+            "source_engine": "aviation_engine",
+            "source_provider": "adsb",
+            "distance_km": 1.58,
+            "bearing_deg": 50.71,
+            "altitude_ft": 2400,
+            "heading_deg": 310,
+            "speed_kts": 118,
+            "confidence_score": 0.735,
+            "overall_alignment": 0.735,
+            "anomaly_conflict": 0.12,
+            "contradiction_pressure": 0.18,
+            "explanatory_completeness": 0.82,
+            "residual_pressure": 0.18,
+            "likely_match": true,
+            "elimination_confidence": 0.735,
+            "anomaly_conflict_score": 0.12,
+            "contradiction_summary": [
+              "silent_behavior_unresolved"
+            ],
+            "unresolved_features": [
+              "instant_vertical_acceleration"
+            ],
+            "topology_domain": "aviation",
+            "explained_features": [
+              "altitude consistency",
+              "flight behavior",
+              "speed profile",
+              "structured maneuvering",
+              "trajectory continuity"
+            ]
+          },
+          {
+            "candidate_id": "CAND-AF5AFFB6",
+            "candidate_type": "aircraft",
+            "source_engine": "aviation_engine",
+            "source_provider": "adsb",
+            "distance_km": 6.14,
+            "bearing_deg": 324.58,
+            "altitude_ft": 31000,
+            "heading_deg": 184,
+            "speed_kts": 441,
+            "confidence_score": 0.682,
+            "overall_alignment": 0.682,
+            "anomaly_conflict": 0.12,
+            "contradiction_pressure": 0.18,
+            "explanatory_completeness": 0.82,
+            "residual_pressure": 0.18,
+            "likely_match": true,
+            "elimination_confidence": 0.682,
+            "anomaly_conflict_score": 0.12,
+            "contradiction_summary": [
+              "silent_behavior_unresolved"
+            ],
+            "unresolved_features": [
+              "instant_vertical_acceleration"
+            ],
+            "topology_domain": "aviation",
+            "explained_features": [
+              "altitude consistency",
+              "flight behavior",
+              "speed profile",
+              "structured maneuvering",
+              "trajectory continuity"
+            ]
+          },
+          {
+            "candidate_id": "CAND-3FF95771",
+            "candidate_type": "aircraft",
+            "source_engine": "aviation_engine",
+            "source_provider": "adsb",
+            "distance_km": 3.08,
+            "bearing_deg": 130.6,
+            "altitude_ft": 12000,
+            "heading_deg": 47,
+            "speed_kts": 232,
+            "confidence_score": 0.682,
+            "overall_alignment": 0.682,
+            "anomaly_conflict": 0.12,
+            "contradiction_pressure": 0.18,
+            "explanatory_completeness": 0.82,
+            "residual_pressure": 0.18,
+            "likely_match": true,
+            "elimination_confidence": 0.682,
+            "anomaly_conflict_score": 0.12,
+            "contradiction_summary": [
+              "silent_behavior_unresolved"
+            ],
+            "unresolved_features": [
+              "instant_vertical_acceleration"
+            ],
+            "topology_domain": "aviation",
+            "explained_features": [
+              "altitude consistency",
+              "flight behavior",
+              "speed profile",
+              "structured maneuvering",
+              "trajectory continuity"
+            ]
+          }
+        ],
+        "ambiguity_score": 0.979,
+        "residual_confidence": 0.18,
+        "confidence_spread": 0.021,
+        "unresolved": false,
+        "fusion_summary": "Dominant manifold collapse resolved as helicopter with collapse score 0.536. Topology state: fragmented / high ambiguity.",
+        "topology_state": {
+          "ambiguity_score": 0.4739,
+          "ambiguity_state": "high",
+          "stability_state": "fragmented",
+          "overlap_score": 1.0,
+          "contradiction_density": 0.75,
+          "residual_instability": 0.432,
+          "cluster_fragmentation": 0.0,
+          "entanglement_score": 0.0
+        },
+        "topology_observability": {
+          "topology_candidates": [
+            {
+              "candidate_id": "CAND-488EB91C",
+              "candidate_type": "helicopter",
+              "candidate_subtype": "commercial",
+              "domain": "aviation",
+              "topology_domains": [
+                "aviation"
+              ],
+              "topology_tags": [
+                "aviation",
+                "adsb",
+                "tracked"
+              ],
+              "collapse_score": 0.735,
+              "confidence_score": 0.735,
+              "elimination_confidence": 0.735,
+              "alignment_vector": {
+                "spatial": 0.95,
+                "temporal": 0.9,
+                "trajectory": 0.75,
+                "behavior": 0.0,
+                "brightness": 0.0,
+                "altitude": 0.5,
+                "speed": 0.5
+              },
+              "pressure_vector": {
+                "contradiction": 0.18,
+                "residual": 0.18,
+                "unresolved": 0.0,
+                "anomaly_conflict": 0.12
+              },
+              "unresolved": false,
+              "likely_match": true,
+              "partial_match": true,
+              "rejected": false,
+              "explained_features": [
+                "altitude consistency",
+                "flight behavior",
+                "speed profile",
+                "structured maneuvering",
+                "trajectory continuity"
+              ],
+              "contradictions": [
+                "silent_behavior_unresolved"
+              ],
+              "unresolved_features": [
+                "instant_vertical_acceleration"
+              ],
+              "motion_geometry": {
+                "heading_deg": 310,
+                "speed_kts": 118,
+                "vertical_rate_fpm": null,
+                "trajectory_points": 0
+              },
+              "position_geometry": {
+                "latitude": 0.009,
+                "longitude": 0.011,
+                "altitude_ft": 2400,
+                "distance_km": 1.58,
+                "bearing_deg": 50.71
+              },
+              "physical_geometry": {
+                "object_shape": null,
+                "lighting_behavior": null,
+                "sound_profile": null,
+                "thermal_signature": null,
+                "brightness": null
+              }
+            },
+            {
+              "candidate_id": "CAND-AF5AFFB6",
+              "candidate_type": "aircraft",
+              "candidate_subtype": "commercial_jet",
+              "domain": "aviation",
+              "topology_domains": [
+                "aviation"
+              ],
+              "topology_tags": [
+                "aviation",
+                "adsb",
+                "tracked"
+              ],
+              "collapse_score": 0.682,
+              "confidence_score": 0.682,
+              "elimination_confidence": 0.682,
+              "alignment_vector": {
+                "spatial": 0.8,
+                "temporal": 0.9,
+                "trajectory": 0.75,
+                "behavior": 0.0,
+                "brightness": 0.0,
+                "altitude": 0.5,
+                "speed": 0.5
+              },
+              "pressure_vector": {
+                "contradiction": 0.18,
+                "residual": 0.18,
+                "unresolved": 0.0,
+                "anomaly_conflict": 0.12
+              },
+              "unresolved": false,
+              "likely_match": true,
+              "partial_match": true,
+              "rejected": false,
+              "explained_features": [
+                "altitude consistency",
+                "flight behavior",
+                "speed profile",
+                "structured maneuvering",
+                "trajectory continuity"
+              ],
+              "contradictions": [
+                "silent_behavior_unresolved"
+              ],
+              "unresolved_features": [
+                "instant_vertical_acceleration"
+              ],
+              "motion_geometry": {
+                "heading_deg": 184,
+                "speed_kts": 441,
+                "vertical_rate_fpm": null,
+                "trajectory_points": 0
+              },
+              "position_geometry": {
+                "latitude": 0.045,
+                "longitude": -0.032,
+                "altitude_ft": 31000,
+                "distance_km": 6.14,
+                "bearing_deg": 324.58
+              },
+              "physical_geometry": {
+                "object_shape": null,
+                "lighting_behavior": null,
+                "sound_profile": null,
+                "thermal_signature": null,
+                "brightness": null
+              }
+            },
+            {
+              "candidate_id": "CAND-3FF95771",
+              "candidate_type": "aircraft",
+              "candidate_subtype": "regional_turboprop",
+              "domain": "aviation",
+              "topology_domains": [
+                "aviation"
+              ],
+              "topology_tags": [
+                "aviation",
+                "adsb",
+                "tracked"
+              ],
+              "collapse_score": 0.682,
+              "confidence_score": 0.682,
+              "elimination_confidence": 0.682,
+              "alignment_vector": {
+                "spatial": 0.8,
+                "temporal": 0.9,
+                "trajectory": 0.75,
+                "behavior": 0.0,
+                "brightness": 0.0,
+                "altitude": 0.5,
+                "speed": 0.5
+              },
+              "pressure_vector": {
+                "contradiction": 0.18,
+                "residual": 0.18,
+                "unresolved": 0.0,
+                "anomaly_conflict": 0.12
+              },
+              "unresolved": false,
+              "likely_match": true,
+              "partial_match": true,
+              "rejected": false,
+              "explained_features": [
+                "altitude consistency",
+                "flight behavior",
+                "speed profile",
+                "structured maneuvering",
+                "trajectory continuity"
+              ],
+              "contradictions": [
+                "silent_behavior_unresolved"
+              ],
+              "unresolved_features": [
+                "instant_vertical_acceleration"
+              ],
+              "motion_geometry": {
+                "heading_deg": 47,
+                "speed_kts": 232,
+                "vertical_rate_fpm": null,
+                "trajectory_points": 0
+              },
+              "position_geometry": {
+                "latitude": -0.018,
+                "longitude": 0.021,
+                "altitude_ft": 12000,
+                "distance_km": 3.08,
+                "bearing_deg": 130.6
+              },
+              "physical_geometry": {
+                "object_shape": null,
+                "lighting_behavior": null,
+                "sound_profile": null,
+                "thermal_signature": null,
+                "brightness": null
+              }
+            }
+          ],
+          "overlap_regions": [
+            {
+              "shared_features": [
+                "altitude consistency",
+                "flight behavior",
+                "speed profile",
+                "structured maneuvering",
+                "trajectory continuity"
+              ],
+              "overlap_score": 1.0,
+              "contributing_candidates": [
+                "CAND-488EB91C",
+                "CAND-AF5AFFB6"
+              ]
+            },
+            {
+              "shared_features": [
+                "altitude consistency",
+                "flight behavior",
+                "speed profile",
+                "structured maneuvering",
+                "trajectory continuity"
+              ],
+              "overlap_score": 1.0,
+              "contributing_candidates": [
+                "CAND-488EB91C",
+                "CAND-3FF95771"
+              ]
+            },
+            {
+              "shared_features": [
+                "altitude consistency",
+                "flight behavior",
+                "speed profile",
+                "structured maneuvering",
+                "trajectory continuity"
+              ],
+              "overlap_score": 1.0,
+              "contributing_candidates": [
+                "CAND-AF5AFFB6",
+                "CAND-3FF95771"
+              ]
+            }
+          ],
+          "contradiction_nodes": {
+            "contradiction_count": 3,
+            "contradiction_density": 0.75,
+            "high_severity_count": 0,
+            "domain_loads": {
+              "aviation": 0.75
+            },
+            "high_severity_descriptions": []
+          },
+          "residual_vectors": {
+            "residual_vector_count": 3,
+            "global_residual_instability": 0.432,
+            "propagation_map": {
+              "aviation": 0.432
+            },
+            "high_instability_domains": {}
+          },
+          "collapse_clusters": {
+            "cluster_count": 1,
+            "cluster_fragmentation": 0.0,
+            "cluster_types": [
+              "aviation"
+            ],
+            "cluster_scores": {
+              "cluster_1": 0.6997
+            }
+          },
+          "entanglements": {
+            "entanglement_count": 0,
+            "global_entanglement_score": 0.0,
+            "high_entanglement_count": 0,
+            "high_entanglement_domains": []
+          }
+        },
+        "metadata": {
+          "candidate_count": 3,
+          "dominant_candidate_id": "CAND-488EB91C",
+          "dominant_collapse_score": 0.536,
+          "topology_enabled": true,
+          "topology_observability": true,
+          "fusion_version": "V5_TOPOLOGY_OBSERVABILITY"
+        }
+      },
+      "residual": {
+        "residual_strength": 0.18,
+        "residual_classification": "weak_residual",
+        "unresolved_features": [],
+        "contradiction_score": 0.0,
+        "emergence_density": 0.108,
+        "anomaly_probability": 0.18,
+        "residual_summary": "Residual classification: weak_residual. Residual strength: 18.0%. Contradictions: no major contradictions.",
+        "metadata": {
+          "base_residual": 0.18,
+          "fusion_ambiguity": 0.979,
+          "dominant_candidate": "helicopter"
+        }
+      },
+      "kod_complete": true,
+      "execution_summary": "KOD completed. Dominant candidate: helicopter. Alignment confidence: 73.5%. Residual classification: weak_residual.",
+      "metadata": {
+        "pipeline_version": "KOD_V3",
+        "engine_count": 1,
+        "engines_run": [
+          "aviation_engine"
+        ],
+        "fusion_complete": true,
+        "residual_complete": true,
+        "active_engines": [
+          "aviation_engine"
+        ]
+      }
+    },
+    "metadata": {
+      "registered_engines": [
+        "aviation_engine",
+        "orbital_engine",
+        "astronomy_engine",
+        "weather_engine",
+        "sensor_engine",
+        "terrain_engine"
+      ],
+      "active_engines": [
+        "aviation_engine"
+      ],
+      "policy_mode": "deep_analysis"
+    }
+  }
+}

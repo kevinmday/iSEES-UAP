@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-05-07T13:15:02.205218+00:00",
+  "observation": {
+    "observation_id": "OBS-20260507-c9d203a5",
+    "report_type": "ROR",
+    "submission": {
+      "submission_time_utc": "2026-05-07T13:15:02.205218+00:00",
+      "submission_channel": "test_harness",
+      "client_version": "unknown",
+      "session_id": ""
+    },
+    "observation_time": {
+      "time_raw": "2026-05-07T13:15:02.205218+00:00",
+      "timezone_raw": "UTC",
+      "time_accuracy": "",
+      "duration_raw": ""
+    },
+    "raw_geo": {
+      "location_text": "Near Medford Oregon",
+      "lat": 42.3265,
+      "lon": -122.8756,
+      "altitude_raw": null,
+      "geo_source": "manual",
+      "location_accuracy": "approximate"
+    },
+    "observer": {
+      "observer_type": "civilian",
+      "observer_count": 2,
+      "language_raw": "en",
+      "experience_level": "",
+      "contact_permitted": false
+    },
+    "environment": {
+      "weather_raw": "clear skies",
+      "visibility_raw": "excellent",
+      "terrain_raw": "mountainous",
+      "light_conditions_raw": "night"
+    },
+    "object_description": {
+      "shape_raw": "orb",
+      "movement_raw": "hovered silently",
+      "lights_raw": "bright white",
+      "sound_raw": "none",
+      "object_count_raw": null,
+      "additional_characteristics_raw": ""
+    },
+    "content": {
+      "narrative_raw": "A bright orb hovered silently above the hills near Medford. It suddenly accelerated upward with no sound.",
+      "media_raw": []
+    },
+    "client_metadata": {
+      "device_type": "",
+      "platform": "",
+      "app_language": "",
+      "network_type": ""
+    },
+    "integrity": {
+      "hash": "",
+      "signature": ""
+    }
+  }
+}

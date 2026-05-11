@@ -1,0 +1,256 @@
+{
+  "schema_version": "2.0",
+  "generated_utc": "2026-05-08T10:08:57.548478+00:00",
+  "observation": {
+    "observation_id": "OBS-20260508-85dff92a",
+    "report_type": "ROR",
+    "submission": {
+      "submission_time_utc": "2026-05-08T10:08:57.548478+00:00",
+      "submission_channel": "web_form",
+      "client_version": "unknown",
+      "session_id": ""
+    },
+    "observation_time": {
+      "time_raw": "",
+      "timezone_raw": "",
+      "time_accuracy": "",
+      "duration_raw": ""
+    },
+    "raw_geo": {
+      "location_text": "Medford Oregon",
+      "lat": 42.374,
+      "lon": -122.871,
+      "altitude_raw": null,
+      "geo_source": "",
+      "location_accuracy": ""
+    },
+    "observer": {
+      "observer_type": "civilian",
+      "observer_count": null,
+      "language_raw": "",
+      "experience_level": "",
+      "contact_permitted": false
+    },
+    "environment": {
+      "weather_raw": "",
+      "visibility_raw": "",
+      "terrain_raw": "",
+      "light_conditions_raw": ""
+    },
+    "object_description": {
+      "shape_raw": "bright_white_light",
+      "movement_raw": "instant vertical maneuvering",
+      "lights_raw": "bright white",
+      "sound_raw": "silent",
+      "object_count_raw": null,
+      "additional_characteristics_raw": ""
+    },
+    "content": {
+      "narrative_raw": "Bright white object moved instantly across the sky with no sound.",
+      "media_raw": []
+    },
+    "client_metadata": {
+      "device_type": "",
+      "platform": "",
+      "app_language": "",
+      "network_type": ""
+    },
+    "integrity": {
+      "hash": "",
+      "signature": ""
+    }
+  },
+  "kod": {
+    "execution_mode": "deep_analysis",
+    "execution_success": true,
+    "engines_executed": [
+      "aviation_engine"
+    ],
+    "engines_failed": [],
+    "execution_summary": "KOD manager completed successfully using 1 engine(s).",
+    "pipeline_result": {
+      "observation": {
+        "observation_id": "OBS-FD6BB4FE",
+        "time": "2026-05-08T10:08:57.548478+00:00",
+        "lat": 42.374,
+        "lon": -122.871,
+        "city": null,
+        "state": null,
+        "shape": "bright_white_light",
+        "movement": "instant vertical maneuvering",
+        "confidence": 0.5,
+        "candidate_count": 3,
+        "residual_score": 0.283,
+        "kod_complete": true
+      },
+      "candidate_count": 3,
+      "candidates": [
+        {
+          "candidate_id": "CAND-30BA6725",
+          "candidate_type": "aircraft",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 5.65,
+          "bearing_deg": 332.3,
+          "altitude_ft": 31000,
+          "heading_deg": 184,
+          "speed_kts": 441,
+          "confidence_score": 0.862,
+          "overall_alignment": 0.862,
+          "likely_match": true,
+          "elimination_confidence": 0.862,
+          "anomaly_conflict_score": 0.0
+        },
+        {
+          "candidate_id": "CAND-9E7CF1AA",
+          "candidate_type": "aircraft",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 2.64,
+          "bearing_deg": 139.23,
+          "altitude_ft": 12000,
+          "heading_deg": 47,
+          "speed_kts": 232,
+          "confidence_score": 0.625,
+          "overall_alignment": 0.625,
+          "likely_match": false,
+          "elimination_confidence": 0.625,
+          "anomaly_conflict_score": 0.0
+        },
+        {
+          "candidate_id": "CAND-9C3CD408",
+          "candidate_type": "helicopter",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 1.35,
+          "bearing_deg": 42.07,
+          "altitude_ft": 2400,
+          "heading_deg": 310,
+          "speed_kts": 118,
+          "confidence_score": 0.625,
+          "overall_alignment": 0.625,
+          "likely_match": false,
+          "elimination_confidence": 0.625,
+          "anomaly_conflict_score": 0.0
+        }
+      ],
+      "fusion": {
+        "dominant_candidate": {
+          "candidate_id": "CAND-30BA6725",
+          "candidate_type": "aircraft",
+          "source_engine": "aviation_engine",
+          "source_provider": "adsb",
+          "distance_km": 5.65,
+          "bearing_deg": 332.3,
+          "altitude_ft": 31000,
+          "heading_deg": 184,
+          "speed_kts": 441,
+          "confidence_score": 0.862,
+          "overall_alignment": 0.862,
+          "likely_match": true,
+          "elimination_confidence": 0.862,
+          "anomaly_conflict_score": 0.0
+        },
+        "ranked_candidates": [
+          {
+            "candidate_id": "CAND-30BA6725",
+            "candidate_type": "aircraft",
+            "source_engine": "aviation_engine",
+            "source_provider": "adsb",
+            "distance_km": 5.65,
+            "bearing_deg": 332.3,
+            "altitude_ft": 31000,
+            "heading_deg": 184,
+            "speed_kts": 441,
+            "confidence_score": 0.862,
+            "overall_alignment": 0.862,
+            "likely_match": true,
+            "elimination_confidence": 0.862,
+            "anomaly_conflict_score": 0.0
+          },
+          {
+            "candidate_id": "CAND-9E7CF1AA",
+            "candidate_type": "aircraft",
+            "source_engine": "aviation_engine",
+            "source_provider": "adsb",
+            "distance_km": 2.64,
+            "bearing_deg": 139.23,
+            "altitude_ft": 12000,
+            "heading_deg": 47,
+            "speed_kts": 232,
+            "confidence_score": 0.625,
+            "overall_alignment": 0.625,
+            "likely_match": false,
+            "elimination_confidence": 0.625,
+            "anomaly_conflict_score": 0.0
+          },
+          {
+            "candidate_id": "CAND-9C3CD408",
+            "candidate_type": "helicopter",
+            "source_engine": "aviation_engine",
+            "source_provider": "adsb",
+            "distance_km": 1.35,
+            "bearing_deg": 42.07,
+            "altitude_ft": 2400,
+            "heading_deg": 310,
+            "speed_kts": 118,
+            "confidence_score": 0.625,
+            "overall_alignment": 0.625,
+            "likely_match": false,
+            "elimination_confidence": 0.625,
+            "anomaly_conflict_score": 0.0
+          }
+        ],
+        "ambiguity_score": 0.763,
+        "residual_confidence": 0.138,
+        "confidence_spread": 0.237,
+        "unresolved": false,
+        "fusion_summary": "Dominant candidate resolved as aircraft with 86.2% alignment confidence.",
+        "metadata": {
+          "candidate_count": 3,
+          "dominant_candidate_id": "CAND-30BA6725"
+        }
+      },
+      "residual": {
+        "residual_strength": 0.283,
+        "residual_classification": "moderate_residual",
+        "unresolved_features": [
+          "silent_vs_known_aircraft",
+          "nonstandard_maneuver_profile"
+        ],
+        "contradiction_score": 0.5,
+        "emergence_density": 0.283,
+        "anomaly_probability": 0.424,
+        "residual_summary": "Residual classification: moderate_residual. Residual strength: 28.3%. Contradictions: silent_vs_known_aircraft, nonstandard_maneuver_profile.",
+        "metadata": {
+          "base_residual": 0.138,
+          "fusion_ambiguity": 0.763,
+          "dominant_candidate": "aircraft"
+        }
+      },
+      "kod_complete": true,
+      "execution_summary": "KOD completed. Dominant candidate: aircraft. Alignment confidence: 86.2%. Residual classification: moderate_residual.",
+      "metadata": {
+        "pipeline_version": "KOD_V1",
+        "engine_count": 1,
+        "engines_run": [
+          "aviation_engine"
+        ],
+        "fusion_complete": true,
+        "residual_complete": true
+      }
+    },
+    "metadata": {
+      "registered_engines": [
+        "aviation_engine",
+        "orbital_engine",
+        "astronomy_engine",
+        "weather_engine"
+      ],
+      "active_engines": [
+        "aviation_engine"
+      ],
+      "policy_mode": "deep_analysis"
+    }
+  }
+}
